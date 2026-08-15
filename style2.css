@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 60px;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 300px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+body > button {
+    padding: 13px 18px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 8px;
+    background-color: #222;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+body > button:hover {
+    background-color: black;
+}
+
+ul {
+    width: 430px;
+    margin: 30px auto;
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 18px;
+}
+
+.delete {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background-color: #e60000;
+}
